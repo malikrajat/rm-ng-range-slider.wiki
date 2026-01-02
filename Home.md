@@ -33,7 +33,7 @@
 
 <div align="center">
 
-  <img src="https://github.com/malikrajat/rm-ng-range-slider/blob/main/assets/range-slider.jpg" alt="rm-ng-pdf-export Demo" width="800"/>
+  <img src="https://github.com/malikrajat/rm-ng-range-slider/blob/main/assets/range-slider.jpg" alt="rm-ng-range-slider Demo" width="800"/>
 
 </div>
 
