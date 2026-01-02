@@ -29,6 +29,15 @@
   <img src="https://img.shields.io/github/stars/malikrajat/rm-ng-range-slider" alt="GitHub stars">
 </p>
 
+## See It In Action
+
+<div align="center">
+
+  <img src="https://github.com/malikrajat/rm-ng-range-slider/blob/main/assets/range-slider.jpg" alt="rm-ng-pdf-export Demo" width="800"/>
+
+</div>
+
+---
 
 <p align="left">
 Advanced, customizable, optimized, minimal, lightweight and fully customizable pure Angular component for dual value range selection. Built with performance in mind for modern Angular applications with zero dependencies.
@@ -68,6 +77,57 @@ Advanced, customizable, optimized, minimal, lightweight and fully customizable p
 <li><strong>Lightweight</strong> - Minimal footprint with optimal performance</li>
 <li><strong>Production Ready</strong> - Battle-tested in real-world applications</li>
 </ul>
+
+
+## Live Demo & Playground
+
+### Try it yourself! Interactive demos available now:
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://stackblitz.com/edit/stackblitz-starters-82qcpd" target="_blank">
+        <img src="https://img.shields.io/badge/⚡_StackBlitz_Demo-1976D2?style=for-the-badge&logo=stackblitz&logoColor=white" alt="StackBlitz Demo"/>
+      </a>
+      <br/>
+      <sub><b>Interactive Playground</b></sub><br/>
+      <sub>Try all features live in your browser</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/malikrajat/rm-ng-range-slider" target="_blank">
+        <img src="https://img.shields.io/badge/📚_Code_Examples-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Examples"/>
+      </a>
+      <br/>
+      <sub><b>Complete Examples</b></sub><br/>
+      <sub>Copy-paste ready code samples</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <br/>
+      <a href="https://www.npmjs.com/package/rm-ng-range-slider" target="_blank">
+        <img src="https://img.shields.io/badge/📦_npm_Package-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm Package"/>
+      </a>
+      <br/>
+      <sub><b>npm Registry</b></sub><br/>
+      <sub>Install and view package details</sub>
+    </td>
+    <td align="center" width="50%">
+      <br/>
+      <a href="https://github.com/malikrajat/rm-ng-range-slider" target="_blank">
+        <img src="https://img.shields.io/badge/⭐_GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository"/>
+      </a>
+      <br/>
+      <sub><b>Source Code</b></sub><br/>
+      <sub>Star, fork, and contribute</sub>
+    </td>
+  </tr>
+</table>
+
+</div>
+
 <hr>
 <h2>Why This Library?</h2>
 <h3>The Problem</h3>
